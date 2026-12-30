@@ -107,6 +107,11 @@
    "practiced": true,
    "minutes": null,
    "note": "short day, under 20 min (exact minutes not given); does not count toward streak"
+  },
+  "2026-12-30": {
+   "practiced": false,
+   "minutes": 0,
+   "note": "away in St. John, no piano (through 2027-01-08)"
   }
  },
  "checkin_sent": "2026-12-30"
